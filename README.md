@@ -4,6 +4,8 @@ I'm Naomi, an aspiring professional in the game industry.
 
 I am a first-year student pursuing Bachelor of Science in Entertainment and Multimedia Computing - Game Programming.
 
+I enjoy new experiences may it be joining competitive events or just trying out new things.
+
 <!--
 **naomiiww/naomiiww** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
